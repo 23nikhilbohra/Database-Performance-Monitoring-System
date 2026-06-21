@@ -1,0 +1,21 @@
+Project Structure
+Database-Performance-Monitoring-System
+│
+├── dataset
+│   └── performance_metrics.csv
+│
+├── sql
+│   ├── schema.sql
+│   └── queries.sql
+│
+├── python
+│   ├── data_collection.py
+│   ├── monitoring.py
+│   └── report_generator.py
+│
+├── dashboard
+│   └── PowerBI.pbix
+│
+├── screenshots
+│
+└── README.md
